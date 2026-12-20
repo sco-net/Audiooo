@@ -220,26 +220,6 @@ Screenshots are written to `app/build/screenshots/` and are useful for reviewing
 `TestAudioooApplication` disables the media session connection because Robolectric cannot host the
 real playback service.
 
-## Verification report
-
-Performed in this environment (Debian 13, JDK 21, no emulator available):
-
-```
-./gradlew :app:testDebugUnitTest :app:assembleDebug :app:assembleRelease
-BUILD SUCCESSFUL
-64 tests, 0 failures
-0 lint errors (1 informational "newer plugin available" warning)
-no INTERNET permission in the merged manifest
-```
-
-Version: `1.4.0` (`versionCode` 6).
-
-Artifacts:
-
-* `app/build/outputs/apk/debug/app-debug.apk`
-* `app/build/outputs/apk/release/app-release-unsigned.apk` (minified and resource-shrunk; sign it
-  with your own keystore before distribution)
-
 ## Next phase ideas
 
 * Sleep timer and playback speed.
